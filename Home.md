@@ -58,9 +58,9 @@ We have used Facebook’s screenshot-tests-for-android plugin to generate screen
 There are some links which can be useful to work with Super Espresso Test Recorder:
 * [Screenshot Testing Framework](http://facebook.github.io/screenshot-tests-for-android/)
 * [Screenshot Tests For Android](http://facebook.github.io/screenshot-tests-for-android/)
-* Android Testing Support Library official documentation
-* Espresso Cheat Sheet
-* Espresso Idling Resources
+* [Android Testing Support Library official documentation](https://google.github.io/android-testing-support-library)
+* [Espresso Cheat Sheet](https://google.github.io/android-testing-support-library/docs/espresso/cheatsheet/index.html)
+* [Espresso Idling Resources](https://dev.jimdo.com/2014/05/09/wait-for-it-a-deep-dive-into-espresso-s-idling-resources/)
 
 
 _Data provided by Saddala. © 2017 SADDALA_
