@@ -8,7 +8,7 @@ We have enhanced the features provided by Android Studio’s Espresso Test Recor
 
 ## Getting Started
 
-This repository contains the Super Espresso Test Recorder plugin in recorderlibs, replace the existing test-recorder plugin in Android Studio (AndroidStudio/plugins/test-recorder/lib/test-recorder.jar) with this plugin. Restart the studio. Will share the Super Espresso Test Recoder code base soon in separate GitHub location.
+This repository contains the Super Espresso Test Recorder plugin in [recorderlibs](https://github.com/Saddala/SuperEspressoTestRecorder/tree/master/recorderlibs), replace the existing test-recorder plugin in Android Studio (AndroidStudio/plugins/test-recorder/lib/test-recorder.jar) with this plugin. Restart the studio. Will share the Super Espresso Test Recoder code base soon in separate GitHub location.
 
 Launch the test recorder.
 
@@ -50,14 +50,14 @@ Custom dependent project for this Super Espresso Test Recorder is added into thi
 
 ## Running the Recorded Tests:
 
-We have used Facebook’s screenshot-tests-for-android plugin to generate screenshots and execute recorded tests. Running recorded tests will be depended on the Facebook’s plugin. You can check this page here to execute your tests.
+We have used Facebook’s screenshot-tests-for-android plugin to generate screenshots and execute recorded tests. Running recorded tests will be depended on the Facebook’s plugin. You can check this page [here](http://facebook.github.io/screenshot-tests-for-android/) to execute your tests.
 
 
 ## Documentation
 
-* There are some links which can be useful to work with Super Espresso Test Recorder:
-* Screenshot Testing Framework
-* Screenshot Tests For Android
+There are some links which can be useful to work with Super Espresso Test Recorder:
+* [Screenshot Testing Framework](http://facebook.github.io/screenshot-tests-for-android/)
+* [Screenshot Tests For Android](http://facebook.github.io/screenshot-tests-for-android/)
 * Android Testing Support Library official documentation
 * Espresso Cheat Sheet
 * Espresso Idling Resources
